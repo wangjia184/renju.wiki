@@ -23,3 +23,11 @@ graph LR;
 # 2. 马尔可夫奖励过程 Markov Reward Process
 
 每次状态转移附带的奖励 $r_{t} \in R$， $s_{t} \overset{r_{t}}{\rightarrow}  s_{t+1}$
+
+```mermaid
+graph LR;
+    s1 -- +0.8 --> s2;
+    s2 -- -1.0 --> s3;
+    s3 -- +0.7 --> s4;
+    s4 -- +0.5 --> s5;
+```
