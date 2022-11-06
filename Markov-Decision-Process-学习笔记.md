@@ -35,6 +35,6 @@ graph LR;
 
 # 2. 马尔可夫决策过程 Markov Decision Process
 
-在马尔可夫奖励过程的基础上，引入动作 $a_{t} \in A$。给定状态`s`, 执行动作`a`进入新的状态`s'`。
+在马尔可夫奖励过程的基础上，引入动作 $a_{t} \in A$。给定状态 $s_{t}$ , 执行动作 $a_{t}$ 进入新的状态 $s_{t+1}$。
 
-$$ s_{1}  \xrightarrow[r_{1}]{a_{1}}  s_{2} \xrightarrow[r_{2}]{a_{2}}  s_{3} \xrightarrow[r_{t}]{a_{t}}  s_{t+1}  $$
+$$ s_{1}  \xrightarrow[r_{1}]{a_{1}}  s_{2} \xrightarrow[r_{2}]{a_{2}} s_{3} \dots \to  s_{t} \xrightarrow[r_{t}]{a_{t}}  s_{t+1}   $$
