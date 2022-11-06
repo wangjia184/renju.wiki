@@ -96,8 +96,12 @@ graph TD;
     a3 -- G9 --> s9;
 ```
 
-# 6. 价值函数
-显而易见， $v_{\pi}(s)$ 与 $q_{\pi}(a|s)$ 有如下关系：
+# 7. Bellman期望方程
+关于， $v_{\pi}(s)$ 与 $q_{\pi}(a|s)$ 有如下关系：
 
-* $v_{\pi}(s) = \sum_{a \in A} \pi(a|s)* q_{\pi}(s, a)$  状态价值函数等于该状态下所有动作的动作价值函数的加权平均值。
+* $v_{\pi}(s) = \sum_{a \in A} \pi(a|s)* q_{\pi}(s, a)$  
 * $q_{\pi}(s, a) = \sum_{r, s'} P(s',r|s,a)[r + \gamma V_{\pi}(s')]$  
+
+可得：
+* $v_{\pi}(s) = \sum_{a \in A} [\pi(a|s)* \sum_{r, s'} P(s',r|s,a)[r + \gamma V_{\pi}(s')] ]$
+* $q_{\pi}(s, a) = \sum_{r, s'} P(s',r|s,a)[r + \gamma \sum_{a'} \pi(a'|s')* q_{\pi}(s', a') ]$
