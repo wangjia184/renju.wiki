@@ -72,6 +72,10 @@ graph TD;
 $$G_{t} = R_{t+1} + \gamma R_{t+2} + \gamma^{2} R_{t+3} + \dots + \gamma^{T-1} R_{T} = \sum_{i=0}^{\infty } \gamma^{i} R_{t+i+1}$$
 
 
+# 6. 状态价值函数
+
+在状态 $s$ 下使用 $\pi$ 策略的价值为所有动作回报的期望。 $V_{\pi}(s) = E_{\pi}[G_{t}|S_{t}=s]$
+
 ```mermaid
 graph TD;
     s --> a1((a1));
