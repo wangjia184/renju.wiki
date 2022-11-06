@@ -33,8 +33,14 @@ graph LR;
 ```
 在现实世界中，奖励一般具有滞后性。
 
-# 2. 马尔可夫决策过程 Markov Decision Process
+# 3. 马尔可夫决策过程 Markov Decision Process
 
 在马尔可夫奖励过程的基础上，引入动作 $A_{t} \in A$。给定状态 $S_{t}$ , 执行动作 $A_{t}$ 进入新的状态 $S_{t+1}$。
 
 $$ S_{1}  \xrightarrow[R_{1}]{A_{1}}  S_{2} \xrightarrow[R_{2}]{A_{2}} S_{3} \dots \to  S_{t} \xrightarrow[R_{t}]{A_{t}}  S_{t+1}   $$
+
+# 4. 动态特性
+
+在状态 $s$ 下执行动作 $s$ 然后进入到状态 $s'$ 并获得奖励 $r$ 的联合条件概率表述为：
+
+$$ P(s',r|s,a)\doteq P_{r} \\left\\{ S_{t+1}=s', R_{t+1}=r | S_{t}=s, A_{t}=a \\right\\}  $$
