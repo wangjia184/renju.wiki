@@ -64,3 +64,9 @@ graph TD;
     style a2 fill:#f9f;
     style a3 fill:#f9f;
 ```
+
+# 5. 回报
+
+定义回报为所有未来奖励的总和，其中 $\gamma$ 为折扣系数。
+
+$$G_{t} = R_{t+1} + \gamma R_{t+2} + \gamma^{2} R_{t+3} + \dots + \gamma^{T-1} R_{T} = \sum_{i=0}^{\infty } \gamma^{i} R_{t+i+1}$$
