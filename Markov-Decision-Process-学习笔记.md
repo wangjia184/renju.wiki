@@ -70,3 +70,23 @@ graph TD;
 定义回报为所有未来奖励的总和，其中 $\gamma$ 为折扣系数。
 
 $$G_{t} = R_{t+1} + \gamma R_{t+2} + \gamma^{2} R_{t+3} + \dots + \gamma^{T-1} R_{T} = \sum_{i=0}^{\infty } \gamma^{i} R_{t+i+1}$$
+
+
+```mermaid
+graph TD;
+    s1 --> a1((a1));
+    s1 --> a2((a2));
+    s1 --> a3((a3));
+    style a1 fill:#f9f;
+    style a2 fill:#f9f;
+    style a3 fill:#f9f;
+    a1 --> s2;
+    a1 --> s3;
+    a1 --> s4;
+    a2 --> s5;
+    a2 --> s6;
+    a2 --> s7;
+    a3 --> s8;
+    a3 --> s9;
+    a3 --> s10;
+```
