@@ -100,8 +100,14 @@ graph TD;
 关于， $v_{\pi}(s)$ 与 $q_{\pi}(a|s)$ 有如下关系：
 
 * $v_{\pi}(s) = \sum_{a \in A} \pi(a|s)* q_{\pi}(s, a)$  
-* $q_{\pi}(s, a) = \sum_{r, s'} P(s',r|s,a)[r + \gamma V_{\pi}(s')]$  
+* $q_{\pi}(s, a) = \sum_{s',r} P(s',r|s,a)[r + \gamma v_{\pi}(s')]$  
 
 可得：
-* $v_{\pi}(s) = \sum_{a \in A} [\pi(a|s)* \sum_{r, s'} P(s',r|s,a)[r + \gamma V_{\pi}(s')] ]$
+* $v_{\pi}(s) = \sum_{a \in A} [\pi(a|s)* \sum_{r, s'} P(s',r|s,a)[r + \gamma v_{\pi}(s')] ]$
 * $q_{\pi}(s, a) = \sum_{r, s'} P(s',r|s,a)[r + \gamma \sum_{a'} \pi(a'|s')* q_{\pi}(s', a') ]$
+
+
+# 8. Bellman优化方程
+
+* $v_{\star}(s) = \max_{a} \sum_{s',r} P(s',r|s,a)[r+\gamma v_{\star}(s')]$ 
+* $q_{\star}(s, a) = \sum_{s',r} P(s',r|s,a)[r + \gamma \max_{a'} q_{\star}(s', a') ]$
