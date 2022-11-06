@@ -60,4 +60,7 @@ graph TD;
     s -- 0.2 --> a1((a1));
     s -- 0.3 --> a2((a2));
     s -- 0.5 --> a3((a3));
+    style a1 fill:#f9f;
+    style a2 fill:#f9f;
+    style a3 fill:#f9f;
 ```
