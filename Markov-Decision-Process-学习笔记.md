@@ -74,19 +74,19 @@ $$G_{t} = R_{t+1} + \gamma R_{t+2} + \gamma^{2} R_{t+3} + \dots + \gamma^{T-1} R
 
 ```mermaid
 graph TD;
-    s1 --> a1((a1));
-    s1 --> a2((a2));
-    s1 --> a3((a3));
+    s --> a1((a1));
+    s --> a2((a2));
+    s --> a3((a3));
     style a1 fill:#f9f;
     style a2 fill:#f9f;
     style a3 fill:#f9f;
-    a1 --> s2;
-    a1 --> s3;
-    a1 --> s4;
-    a2 --> s5;
-    a2 --> s6;
-    a2 --> s7;
-    a3 --> s8;
-    a3 --> s9;
-    a3 --> s10;
+    a1 -- G1 --> s1;
+    a1 -- G2 --> s2;
+    a1 -- G3 --> s3;
+    a2 -- G4 --> s4;
+    a2 -- G5 --> s5;
+    a2 -- G6 --> s6;
+    a3 -- G7 --> s7;
+    a3 -- G8 --> s8;
+    a3 -- G9 --> s9;
 ```
